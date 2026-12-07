@@ -13,4 +13,4 @@ An AI-driven dermatology assistant that analyzes skin lesions using Deep Learnin
 * **Build Tool**: Vite.
 
 ## 👩‍💻 Developer
-**Habiba** - 3rd Year AI Student.
+**Habiba Mohamed** - AI engineer and full-stack developer.
