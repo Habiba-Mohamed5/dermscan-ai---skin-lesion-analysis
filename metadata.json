@@ -1,6 +1,5 @@
-
 {
   "name": "DermScan AI - Skin Lesion Analysis",
-  "description": "A high-performance AI-driven platform for skin cancer detection and classification, developed for medical educational purposes.",
+  "description": "Skin lesion analysis with Gemini: upload a photo of a lesion and get a structured ABCDE read-out in English or Arabic.",
   "requestFramePermissions": []
 }
